@@ -16,8 +16,6 @@ Undergraduate at Nanjing University of Posts and Telecommunications. I work on L
 
 **Projects**
 
-- [bench-truth](https://github.com/oscar030406/bench-truth): a streaming server with known timings, to measure how accurate LLM serving benchmarks are. With a true TTFT of 51 ms, five clients reported 72 to 144 ms when 256 requests of equal length ran in step. With mixed lengths, the error of the two clients that I tested again was about 1 ms.
-- [parser-conformance](https://github.com/oscar030406/parser-conformance): conformance checks that find bugs in vLLM's tool-call and reasoning parsers, with vLLM's own tests as seeds
 - [museum-of-attention](https://github.com/oscar030406/museum-of-attention): a walk through the history of attention modules, 2014–2026 ([website](https://attention.chenmingkun.cn))
 - [math-conjecture-blitz](https://github.com/oscar030406/math-conjecture-blitz): proofs and counterexamples for open conjectures, worked out with language models and checked with Lean 4 and scripts
 
