@@ -12,13 +12,14 @@ Undergraduate at Nanjing University of Posts and Telecommunications. I work on L
   - [#2523](https://github.com/modelscope/evalscope/pull/2523): the report shows the input token throughput, which was always 0
 - [llm-d/llm-d-inference-sim#1080](https://github.com/llm-d/llm-d-inference-sim/pull/1080): the simulated delay between tokens no longer drifts. An output of 1,001 tokens at 2 ms each took about 2.2 s and now takes 2.00 s
 - [containerd/overlaybd#495](https://github.com/containerd/overlaybd/pull/495): three command-line tools no longer crash at startup when the default config file is missing
-- [redd34/canitoolcall#42](https://github.com/redd34/canitoolcall/pull/42) and [#47](https://github.com/redd34/canitoolcall/pull/47): test fixtures for tool calls that a token limit cuts off
+- [redd34/canitoolcall](https://github.com/redd34/canitoolcall), a conformance suite for tool-call parsers:
+  - [#107](https://github.com/redd34/canitoolcall/pull/107): a test engine for vLLM's Rust frontend, which needs no model. It runs 549 fixtures through the released server
+  - [#42](https://github.com/redd34/canitoolcall/pull/42) and [#47](https://github.com/redd34/canitoolcall/pull/47): test fixtures for tool calls that a token limit cuts off
 
 **In review**
 
 - Tool-call parsers that lose or change arguments: [Xinference](https://github.com/xorbitsai/inference/pull/6713), [SGLang](https://github.com/sgl-project/sglang/pull/59180), [LMDeploy](https://github.com/InternLM/lmdeploy/pull/5366), [mlx-vlm](https://github.com/Neywa-Labs/mlx-vlm/pull/3014), [vllm-mlx](https://github.com/waybarrios/vllm-mlx/pull/892), [smg](https://github.com/smg-project/smg/pull/12877), [XGrammar](https://github.com/mlc-ai/xgrammar/pull/1202)
 - vLLM parsers that drop model output: [#67491](https://github.com/vllm-project/vllm/pull/67491), [#67496](https://github.com/vllm-project/vllm/pull/67496), [#67509](https://github.com/vllm-project/vllm/pull/67509)
-- A test engine for vLLM's Rust frontend, which needs no model: [canitoolcall](https://github.com/redd34/canitoolcall/pull/107)
 - TTFT errors in benchmark clients: [vLLM](https://github.com/vllm-project/vllm/pull/67624), [SGLang](https://github.com/sgl-project/sglang/pull/50505), [TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM/pull/22283), [InferenceX](https://github.com/SemiAnalysisAI/InferenceX/pull/5088). Several of them share one cause in [aiohttp](https://github.com/aio-libs/aiohttp/pull/14380)
 - Agent sandboxes and environments: file moves across mounts in [OpenSandbox](https://github.com/opensandbox-group/OpenSandbox/pull/3780), version locks in [OpenEnv](https://github.com/openenv/OpenEnv/pull/1873), host setup in [AgentENV](https://github.com/kvcache-ai/AgentENV/pull/656)
 
