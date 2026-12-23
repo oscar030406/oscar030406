@@ -5,7 +5,9 @@ Undergraduate at Nanjing University of Posts and Telecommunications. I work on L
 **Merged upstream**
 
 - [vllm-project/vllm#76272](https://github.com/vllm-project/vllm/pull/76272): in the Rust frontend, a Gemma 4 tool argument such as `1e-05` now arrives as a number and not as a string
-- [xorbitsai/inference#6554](https://github.com/xorbitsai/inference/pull/6554): six tool-call parsers now decode Python values such as `True`, `None` and dictionaries, which some chat templates write, when the tool's schema calls for them
+- [xorbitsai/inference](https://github.com/xorbitsai/inference), the tool-call parsers:
+  - [#6713](https://github.com/xorbitsai/inference/pull/6713): the Qwen and GLM-5 parsers no longer cut off a call when an argument contains `</tool_call>`
+  - [#6554](https://github.com/xorbitsai/inference/pull/6554): six parsers now decode Python values such as `True`, `None` and dictionaries, which some chat templates write, when the tool's schema calls for them
 - [modelscope/evalscope](https://github.com/modelscope/evalscope), the benchmark client:
   - [#2486](https://github.com/modelscope/evalscope/pull/2486): on Python 3.12 and later, the time to first token (TTFT) at 256 parallel requests was 77 to 85 ms and is now 55 to 58 ms, because reading results no longer blocks the event loop
   - [#2088](https://github.com/modelscope/evalscope/pull/2088): each request no longer adds two thread-pool lookups to its TTFT
@@ -18,7 +20,7 @@ Undergraduate at Nanjing University of Posts and Telecommunications. I work on L
 
 **In review**
 
-- Tool-call parsers that lose or change arguments: [Xinference](https://github.com/xorbitsai/inference/pull/6713), [SGLang](https://github.com/sgl-project/sglang/pull/59180), [LMDeploy](https://github.com/InternLM/lmdeploy/pull/5366), [mlx-vlm](https://github.com/Neywa-Labs/mlx-vlm/pull/3014), [vllm-mlx](https://github.com/waybarrios/vllm-mlx/pull/892), [smg](https://github.com/smg-project/smg/pull/12877), [XGrammar](https://github.com/mlc-ai/xgrammar/pull/1202)
+- Tool-call parsers that lose or change arguments: [SGLang](https://github.com/sgl-project/sglang/pull/59180), [LMDeploy](https://github.com/InternLM/lmdeploy/pull/5366), [mlx-vlm](https://github.com/Neywa-Labs/mlx-vlm/pull/3014), [vllm-mlx](https://github.com/waybarrios/vllm-mlx/pull/892), [smg](https://github.com/smg-project/smg/pull/12877), [XGrammar](https://github.com/mlc-ai/xgrammar/pull/1202)
 - vLLM parsers that drop model output: [#67491](https://github.com/vllm-project/vllm/pull/67491), [#67496](https://github.com/vllm-project/vllm/pull/67496), [#67509](https://github.com/vllm-project/vllm/pull/67509)
 - TTFT errors in benchmark clients: [vLLM](https://github.com/vllm-project/vllm/pull/67624), [SGLang](https://github.com/sgl-project/sglang/pull/50505), [TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM/pull/22283), [InferenceX](https://github.com/SemiAnalysisAI/InferenceX/pull/5088). Several of them share one cause in [aiohttp](https://github.com/aio-libs/aiohttp/pull/14380)
 - Agent sandboxes and environments: file moves across mounts in [OpenSandbox](https://github.com/opensandbox-group/OpenSandbox/pull/3780), version locks in [OpenEnv](https://github.com/openenv/OpenEnv/pull/1873), host setup in [AgentENV](https://github.com/kvcache-ai/AgentENV/pull/656)
