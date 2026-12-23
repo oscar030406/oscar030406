@@ -13,7 +13,7 @@ Undergraduate at Nanjing University of Posts and Telecommunications. I work on L
 - [llm-d/llm-d-inference-sim#1080](https://github.com/llm-d/llm-d-inference-sim/pull/1080): the simulated delay between tokens no longer drifts. An output of 1,001 tokens at 2 ms each took about 2.2 s and now takes 2.00 s
 - [containerd/overlaybd#495](https://github.com/containerd/overlaybd/pull/495): three command-line tools no longer crash at startup when the default config file is missing
 - [redd34/canitoolcall](https://github.com/redd34/canitoolcall), a conformance suite for tool-call parsers:
-  - [#107](https://github.com/redd34/canitoolcall/pull/107): a test engine for vLLM's Rust frontend, which needs no model. It runs 549 fixtures through the released server
+  - [#107](https://github.com/redd34/canitoolcall/pull/107) and [#112](https://github.com/redd34/canitoolcall/pull/112): a test engine for vLLM's Rust frontend, which needs no model. It runs 549 fixtures through the released server
   - [#42](https://github.com/redd34/canitoolcall/pull/42) and [#47](https://github.com/redd34/canitoolcall/pull/47): test fixtures for tool calls that a token limit cuts off
 
 **In review**
